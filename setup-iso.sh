@@ -3,7 +3,7 @@
 username="$1"
 git clone https://github.com/EndeavourOS-Community-Editions/qtile
 
-cd qtile-eos-mine
+cd qtile
 cp -R .config /home/$username/
 chmod +x /home/$username/.config/qtile/autostart.sh
 chmod +x /home/$username/.config/rofi/powermenu.sh
