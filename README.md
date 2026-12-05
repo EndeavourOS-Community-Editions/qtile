@@ -2,6 +2,19 @@
 
 **QTile EndeavourOS Community Edition**
 
+
+---
+
+## QTile - setup by codic12
+
+<img src="https://raw.githubusercontent.com/EndeavourOS-Community-Editions/qtile/refs/heads/main/assets/screenshot_2.png" alt="banner" width="200"/>
+
+**Info:** QTile EndeavourOS Community Edition, with custom bar using xfce4-terminal.
+
+**Link to Sources:** https://github.com/EndeavourOS-Community-Editions/qtile
+
+**Raw isomode script link:** https://raw.githubusercontent.com/EndeavourOS-Community-Editions/qtile/refs/heads/main/setup-iso.sh
+
 ---
 
 ## Installation:
