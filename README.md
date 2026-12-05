@@ -2,7 +2,7 @@
 
 **QTile EndeavourOS Community Edition**
 
-
+## non working - needs to get fixed -- join to help ;)
 ---
 
 ## QTile - setup by codic12
