@@ -14,7 +14,7 @@ cp .Xresources /home/$username/
 cp .gtkrc-2.0 /home/$username
 chown -R $username:$username /home/$username/.config
 
-pacman -S --needed --noconfirm - <packages-repository.txt
+pacman -S --needed --noconfirm - < packages-repository.txt
 
 cd ..
 rm -rf qtile-eos-mine
